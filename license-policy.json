@@ -1,11 +1,33 @@
 {
   "app": "ai-video-pro",
   "version": 2,
-  "updatedAt": "2026-12-03T13:01:45.895Z",
+  "updatedAt": "2026-12-03T13:02:25.657Z",
   "revokedKids": [
     "K26120361B1"
   ],
   "overrides": {},
-  "shortKeys": {},
-  "sig": "tWb8beWac33I92Y374PHgmdqc9ILG6C2JwStpsvVLax8F7xNOww3rHNlAezmjNEA_ESVFsmozxk0YEC_q4H0AA"
+  "shortKeys": {
+    "a332db5ce74c66b139210824": {
+      "kid": "K261203D6FE",
+      "hwidHash": "7e17bd71bd7940d1",
+      "hwidMask": "AIVP-9E5A-****-DBB9",
+      "plan": "VIP",
+      "exp": "2027-12-03",
+      "features": [
+        "characters",
+        "affiliate",
+        "film",
+        "batch",
+        "reup",
+        "history",
+        "listing",
+        "analytics",
+        "genimg",
+        "mockup"
+      ],
+      "active": true,
+      "reason": ""
+    }
+  },
+  "sig": "1iLXFN06ZkIF5ORr4ACo7Y15C22RiIfXwLETzWffnUVXxg0W-_yEplGQ1ppskzAnZEzQXKor3Zsd97PIBOZrAw"
 }
