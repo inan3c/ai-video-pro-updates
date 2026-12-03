@@ -1,8 +1,11 @@
 {
   "app": "ai-video-pro",
-  "version": 1,
-  "updatedAt": "2026-12-03T08:28:31.721Z",
-  "revokedKids": [],
+  "version": 2,
+  "updatedAt": "2026-12-03T13:01:45.895Z",
+  "revokedKids": [
+    "K26120361B1"
+  ],
   "overrides": {},
-  "sig": "k88G0MTMxechgpWa5zdAMsHERK4npfttoN8YvfccpJ8d4z7e8OGvWfRKm8CcT0Ky_888vFTaOW6pi5rkQSrNBQ"
+  "shortKeys": {},
+  "sig": "tWb8beWac33I92Y374PHgmdqc9ILG6C2JwStpsvVLax8F7xNOww3rHNlAezmjNEA_ESVFsmozxk0YEC_q4H0AA"
 }
