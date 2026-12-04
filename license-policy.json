@@ -1,7 +1,7 @@
 {
   "app": "ai-video-pro",
-  "version": 2,
-  "updatedAt": "2026-12-03T13:02:25.657Z",
+  "version": 3,
+  "updatedAt": "2026-12-04T09:26:40.201Z",
   "revokedKids": [
     "K26120361B1"
   ],
@@ -12,6 +12,14 @@
       "hwidHash": "7e17bd71bd7940d1",
       "hwidMask": "AIVP-9E5A-****-DBB9",
       "plan": "VIP",
+      "planTier": "pro_self",
+      "dailyVideoLimit": 0,
+      "imageCreditsLimit": 0,
+      "quotaBatchId": "",
+      "maxConcurrentAccounts": 99,
+      "tabsPerAccount": 3,
+      "randomDelayMinSec": 1,
+      "randomDelayMaxSec": 15,
       "exp": "2027-12-03",
       "features": [
         "characters",
@@ -29,5 +37,128 @@
       "reason": ""
     }
   },
-  "sig": "1iLXFN06ZkIF5ORr4ACo7Y15C22RiIfXwLETzWffnUVXxg0W-_yEplGQ1ppskzAnZEzQXKor3Zsd97PIBOZrAw"
+  "paymentConfig": {
+    "bankCode": "TCB",
+    "bankName": "Techcombank",
+    "accountNumber": "19033172633011",
+    "accountName": "PHAN DUY CAN",
+    "zaloPhone": "",
+    "zaloUrl": "",
+    "freeTrial3DaysEnabled": true,
+    "freeTrialText": "Tặng ngay 3 ngày dùng thử miễn phí toàn bộ tính năng — gửi Mã máy qua Zalo cho Admin kích hoạt!",
+    "imageCreditCost": 49,
+    "subscriptionPlans": [
+      {
+        "id": "1m",
+        "code": "KEY1TH",
+        "title": "📅 Gói 1 Tháng",
+        "days": 30,
+        "priceVnd": 129000,
+        "badge": "",
+        "vip": false
+      },
+      {
+        "id": "3m",
+        "code": "KEY3TH",
+        "title": "🚀 Gói 3 Tháng",
+        "days": 90,
+        "priceVnd": 329000,
+        "badge": "-15%",
+        "vip": false
+      },
+      {
+        "id": "6m",
+        "code": "KEY6TH",
+        "title": "⭐ Gói 6 Tháng",
+        "days": 180,
+        "priceVnd": 599000,
+        "badge": "-23% · VIP",
+        "vip": true
+      },
+      {
+        "id": "1y",
+        "code": "KEY1NAM",
+        "title": "👑 Gói 1 Năm",
+        "days": 365,
+        "priceVnd": 799000,
+        "badge": "-35% · VIP",
+        "vip": true
+      }
+    ],
+    "videoPackages": [
+      {
+        "id": "day_20",
+        "code": "GOI10K",
+        "title": "🔥 Gói Khởi Đầu",
+        "turns": 20,
+        "priceVnd": 10000,
+        "desc": "0–20 Video / 24h · Chạy ngay không cần tài khoản"
+      },
+      {
+        "id": "day_50",
+        "code": "GOI20K",
+        "title": "⚡ Gói Tiết Kiệm",
+        "turns": 50,
+        "priceVnd": 20000,
+        "desc": "20–50 Video / 24h · Phù hợp xây kênh KOC / Affiliate"
+      },
+      {
+        "id": "day_100",
+        "code": "GOI50K",
+        "title": "🚀 Gói Tăng Tốc",
+        "turns": 150,
+        "priceVnd": 50000,
+        "desc": "50–150 Video / 24h · Ưu tiên luồng đa nhân cực nhanh"
+      },
+      {
+        "id": "day_unlimited",
+        "code": "GOI199K",
+        "title": "👑 Không Giới Hạn",
+        "turns": 1000,
+        "priceVnd": 199000,
+        "desc": "Chạy thoải mái 24h · Hỗ trợ ưu tiên Veo 3 + Muse"
+      }
+    ],
+    "imageCreditPacks": [
+      {
+        "id": "img_10k",
+        "code": "IMG10K",
+        "title": "🖼️ 10.000 Credit Ảnh",
+        "credits": 10000,
+        "priceVnd": 10000,
+        "desc": "~204 ảnh AI (49đ/ảnh, không hết hạn ngày)"
+      },
+      {
+        "id": "img_50k",
+        "code": "IMG50K",
+        "title": "🎨 55.000 Credit Ảnh",
+        "credits": 55000,
+        "priceVnd": 50000,
+        "desc": "~1.122 ảnh AI (tặng thêm +10% credit)"
+      },
+      {
+        "id": "img_100k",
+        "code": "IMG100K",
+        "title": "💎 120.000 Credit Ảnh",
+        "credits": 120000,
+        "priceVnd": 100000,
+        "desc": "~2.448 ảnh AI (tặng thêm +20% credit)"
+      }
+    ]
+  },
+  "veo3PoolConfig": {
+    "maxConcurrentAccounts": 3,
+    "tabsPerAccount": 3,
+    "randomDelayMinSec": 2,
+    "randomDelayMaxSec": 25,
+    "autoDowngradeImageOnly": true
+  },
+  "cloudPoolMeta": {
+    "count": 0,
+    "flowCount": 0,
+    "museCount": 0,
+    "updatedAt": null
+  },
+  "cloudPoolVault": "",
+  "sig": "hTx73ShVaWE7Hpf-f7As4uQgprqJ5_s5rO2aK3dmfCyHbvH0h3dMIF4VIbTJheMA6HkNKdKedXUGk_jYTKx_Dw"
 }
