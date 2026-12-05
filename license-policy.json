@@ -1,7 +1,7 @@
 {
   "app": "ai-video-pro",
   "version": 3,
-  "updatedAt": "2026-12-04T12:52:10.456Z",
+  "updatedAt": "2026-12-05T00:34:23.410Z",
   "revokedKids": [
     "K26120361B1"
   ],
@@ -144,7 +144,8 @@
         "priceVnd": 100000,
         "desc": "~2.448 ảnh AI (tặng thêm +20% credit)"
       }
-    ]
+    ],
+    "autoPayEnabled": true
   },
   "veo3PoolConfig": {
     "maxConcurrentAccounts": 3,
@@ -160,5 +161,5 @@
     "updatedAt": null
   },
   "cloudPoolVault": "",
-  "sig": "LNMZ4PN_3KumsIwEWG7LdcV_vjEE5hv3N4XTbS1Z1sejQqe1mq3OJr-80iqiJbHjKIDX8S9fBvgEtloVFikiAg"
+  "sig": "VKjvmk4kjNOMlK0Z92ir_L4PSccbqlLZxPBr2pyj5M0fOBNk2dYkwhc4Al2bxqkd0lecHx4AUCrw5914cEJ3Ag"
 }
