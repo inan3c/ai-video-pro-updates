@@ -1,7 +1,7 @@
 {
   "app": "ai-video-pro",
   "version": 3,
-  "updatedAt": "2026-12-05T01:13:54.825Z",
+  "updatedAt": "2026-12-06T09:28:57.342Z",
   "revokedKids": [
     "K26120361B1"
   ],
@@ -44,6 +44,7 @@
     "accountName": "PHAN DUY CAN",
     "zaloPhone": "",
     "zaloUrl": "",
+    "hidePricingPlans": true,
     "freeTrial3DaysEnabled": true,
     "freeTrialText": "Tặng ngay 3 ngày dùng thử miễn phí toàn bộ tính năng — gửi Mã máy qua Zalo cho Admin kích hoạt!",
     "imageCreditCost": 49,
@@ -161,5 +162,5 @@
     "updatedAt": null
   },
   "cloudPoolVault": "",
-  "sig": "AG4hv0dpHLbf9LhDKgFUaIfVBvUPthuuVj9_pQSYCH6AxXSjFybntiNjJbi5iXic5gAelE2w2Unu-dgXVBWZAw"
+  "sig": "pS3RbsuShUiZqyry8zJw1JuwJUjAza27Um4hrpiSEVJ8pGNtDoeT6iTlUdtvCkYrfwEV6LJxZmcoyN5VygsYAw"
 }
