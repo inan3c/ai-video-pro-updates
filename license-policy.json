@@ -1,12 +1,41 @@
 {
   "app": "ai-video-pro",
   "version": 3,
-  "updatedAt": "2026-12-06T09:29:17.260Z",
+  "updatedAt": "2026-12-08T01:16:32.370Z",
   "revokedKids": [
     "K26120361B1"
   ],
   "overrides": {},
   "shortKeys": {
+    "6c838b359f33a10ba81db4ad": {
+      "kid": "K261208A5A2",
+      "hwidHash": "df50d2b676895dd0",
+      "hwidMask": "AIVP-5E11-****-96FB",
+      "plan": "LIFETIME",
+      "planTier": "pro_self",
+      "dailyVideoLimit": 0,
+      "imageCreditsLimit": 0,
+      "quotaBatchId": "BMXE0DOTK",
+      "maxConcurrentAccounts": 99,
+      "tabsPerAccount": 3,
+      "randomDelayMinSec": 1,
+      "randomDelayMaxSec": 15,
+      "exp": "lifetime",
+      "features": [
+        "characters",
+        "affiliate",
+        "film",
+        "batch",
+        "reup",
+        "history",
+        "listing",
+        "analytics",
+        "genimg",
+        "mockup"
+      ],
+      "active": true,
+      "reason": ""
+    },
     "a332db5ce74c66b139210824": {
       "kid": "K261203D6FE",
       "hwidHash": "7e17bd71bd7940d1",
@@ -162,5 +191,5 @@
     "updatedAt": null
   },
   "cloudPoolVault": "",
-  "sig": "6eXpQlLDKl59ho1TfoPDeFRloAruYrufqUW4p3gcf9lnGrouNqDQyt-138l4_tAHFBYtRgR4BQIHjTq0aqmWAQ"
+  "sig": "qYpi0PiMqqVKxWeibxQKwuuuKgatM8Lr0Q59YlBqcgsk1HzjppyUDCtedfzEJiAjXltW_OKjAK2WX2_SMO3-BQ"
 }
