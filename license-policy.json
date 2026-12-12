@@ -1,7 +1,7 @@
 {
   "app": "ai-video-pro",
   "version": 3,
-  "updatedAt": "2026-12-08T06:36:56.070Z",
+  "updatedAt": "2026-12-12T10:26:44.509Z",
   "revokedKids": [
     "K26120361B1"
   ],
@@ -249,5 +249,5 @@
     "updatedAt": null
   },
   "cloudPoolVault": "",
-  "sig": "DKMjLsdt0AoQIvj9PCaV6OXWvb06BG0TfjiKVS5858mOL1I3FIEKonZtT761pCxiXvczx5A9gdXN0iE4fmvYBw"
+  "sig": "w5JH9qhYMzr01VG8sfdwp1-inv8A13xKfCqJYpQ9VZ2tSBvz-X2mA5pYg3oWGEraPaLV_xHD0SIVi3ONTQNMDA"
 }
